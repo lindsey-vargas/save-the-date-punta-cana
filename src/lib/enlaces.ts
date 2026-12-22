@@ -16,7 +16,7 @@ export function enlaceGoogleCalendar() {
     action: "TEMPLATE",
     text: evento.calendario.titulo,
     dates: `${aFormatoGoogle(inicio)}/${aFormatoGoogle(fin)}`,
-    details: evento.calendario.detalles,
+    details: evento.calendario.descripcion,
     location: evento.destino,
   });
 
