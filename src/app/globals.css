@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-crema: var(--evento-crema);
+  --color-crema-profunda: var(--evento-crema-profunda);
+  --color-marfil: var(--evento-marfil);
+  --color-dorado: var(--evento-dorado);
+  --color-dorado-suave: var(--evento-dorado-suave);
+  --color-tinta: var(--evento-tinta);
+  --color-tinta-suave: var(--evento-tinta-suave);
+  --font-serif: var(--font-playfair), "Palatino Linotype", Palatino, serif;
+  --font-script: var(--font-allura), "Segoe Script", cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--evento-crema);
+  color: var(--evento-tinta);
+  font-family: var(--font-serif), "Palatino Linotype", Palatino, serif;
+}
+
+.papel {
+  background-color: var(--evento-crema);
+  background-image:
+    radial-gradient(
+      ellipse at 15% 0%,
+      color-mix(in srgb, var(--evento-dorado-suave) 38%, transparent),
+      transparent 46%
+    ),
+    radial-gradient(
+      ellipse at 100% 100%,
+      color-mix(in srgb, var(--evento-dorado) 16%, transparent),
+      transparent 42%
+    ),
+    radial-gradient(
+      color-mix(in srgb, var(--evento-dorado) 18%, transparent) 0.45px,
+      transparent 0.45px
+    );
+  background-size: auto, auto, 8px 8px;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--evento-dorado) 32%, white);
+  color: var(--evento-tinta);
+}
+
+:focus-visible {
+  outline: 1px solid var(--evento-dorado);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
